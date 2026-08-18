@@ -1,0 +1,18 @@
+# Entorno virtual de Python
+/backend/.venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivo de variables de entorno (contiene secretos)
+.env
+
+# Archivos de embeddings generados (deben generarse en cada máquina)
+/backend/data/embeddings/*.npy
+
+# Archivos específicos del sistema operativo
+.DS_Store
+Thumbs.db
